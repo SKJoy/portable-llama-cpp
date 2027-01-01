@@ -18,13 +18,16 @@ An **out of the box** functional **AI** inference package. It is based on **LLaM
 
 ---
 
-🐳 One line [**Docker** container launcher](https://cdn.cozmi.me/plc/generate.php).
+### 🐳 One line [**Docker** container launcher](https://cdn.cozmi.me/plc/generate.php)
+
+This is the recommended way. The example below are for the bare minimal technical demonstration. Check `⚙️ Automated deployment` section too
 
 ### 💻 **CPU** only
 
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="Secret-Authorization-Token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     skjoy2001/portable-llama-cpp:latest
@@ -35,6 +38,7 @@ docker run -d \
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="Secret-Authorization-Token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     --gpus all \
@@ -46,6 +50,7 @@ docker run -d \
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="Secret-Authorization-Token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     --device /dev/dri:/dev/dri \
@@ -175,6 +180,8 @@ docker pull skjoy2001/portable-llama-cpp:latest; \
     $GPU_FLAG skjoy2001/portable-llama-cpp:latest
 ```
 
+The `generate.php` script is provided for a hosted configuration generator. It can act as an one line deployment provider.
+
 ## 🛠️ Model customization
 
 - Download **GGUF** model files and put them into the `Model` folder (on host) with corresponding name
@@ -186,6 +193,12 @@ Priviledged network capacity is required for the **Docker** container to establi
 
 - `--cap-add=NET_ADMIN`
 - `--device=/dev/net/tun`
+
+## 🐳 **Docker compose** deployment
+
+- Rename `example.env` to `.env` and customize
+- Rename `example.plc.env` to `plc.env` and customize
+- Deploy: `docker compose up -d`
 
 ## 🛠️ Troubleshooting
 
