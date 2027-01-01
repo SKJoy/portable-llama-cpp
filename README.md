@@ -20,11 +20,14 @@ An **out of the box** functional **AI** inference package. It is based on **LLaM
 
 🐳 One line [**Docker** container launcher](https://cdn.cozmi.me/plc/generate.php).
 
+🔑 Replace `your-secret-token` in the commands below with your own token, then use it as the `API key` in your **AI** client. Requests without a valid token are rejected with `401`.
+
 ### 💻 **CPU** only
 
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="your-secret-token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     skjoy2001/portable-llama-cpp:latest
@@ -35,6 +38,7 @@ docker run -d \
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="your-secret-token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     --gpus all \
@@ -46,6 +50,7 @@ docker run -d \
 ```bash
 docker run -d \
     --name portable-llama-cpp \
+    -e AUTHENTICATION_TOKEN="your-secret-token" \
     -v ./Model:/LLaMA.CPP/Model \
     -p 65496:80 \
     --device /dev/dri:/dev/dri \
@@ -72,7 +77,7 @@ All OpenAI compatible AI clients are more or less the same. The user interface m
 
 ### 📦 Deployment
 
-- `AUTHENTICATION_TOKEN`: Secure with **Bearer** authentication token. Your **AI** clients/agents will need this **token** to connect to **Portable LLaMA.CPP**. Use **comma** separated keys for multiple key based authentication.
+- `AUTHENTICATION_TOKEN`: Secure with **Bearer** authentication token. Your **AI** clients/agents will need this **token** to connect to **Portable LLaMA.CPP**. Use **comma** separated keys for multiple key based authentication. If this is not set, every request is rejected with `401`.
 - `SSL_DOMAIN`: Let the system generate a self signed **SSL certificate** for secure **HTTPS** connection to your **Portable LLaMA.CPP** instance. Note that your **AI** clients must support **self signed SSL certificate** for this to work. You can also import your own real **SSL certificate** with a **mounted volume** and **Portable LLaMA.CPP** won't overwrite them.
 
 ### 🧠 LLM
