@@ -14,6 +14,10 @@ An **out of the box** functional **AI** inference package. It is based on **LLaM
 
 ## 🚀 Quick launch
 
+⚠️ It may take some time to download initial models upon first launch, be patient. Check container log for update.
+
+---
+
 🐳 One line [**Docker** container launcher](https://cdn.cozmi.me/plc/generate.php).
 
 ### 💻 **CPU** only

@@ -4,6 +4,8 @@
 *.code-*
 # *.sh
 
+AGENTS.md
+
 /Build/llama.cpp-src/
 /Cache/
 /Configuration/
