@@ -1,0 +1,18 @@
+.env
+.vsc*
+
+*.code-*
+# *.sh
+
+/Build/llama.cpp-src/
+/Cache/
+/Configuration/
+/Log/
+/Model/
+/Netbird/
+/Other/
+/SSL/
+
+/*.sh
+/plc.env
+

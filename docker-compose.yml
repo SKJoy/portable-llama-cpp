@@ -1,0 +1,39 @@
+services:
+
+  main:
+    image: skjoy2001/portable-llama-cpp:latest
+    restart: unless-stopped
+    env_file: plc.env
+    volumes:
+      - ${VOLUME_PATH}Cache:/LLaMA.CPP/Cache
+      - ${VOLUME_PATH}Configuration:/LLaMA.CPP/Configuration
+      # - ${VOLUME_PATH}Log:/var/log
+      - ${VOLUME_PATH}Model:/LLaMA.CPP/Model
+      - ${VOLUME_PATH}SSL:/SSL
+      - ${VOLUME_PATH}Netbird:/var/lib/netbird
+      - ${VOLUME_PATH}Other:/Other
+      # Custom Model.ini file
+      # - ${VOLUME_PATH}Model.ini:/LLaMA.CPP/Model.ini
+    ports:
+      - ${PLC_IP_HTTP:-0.0.0.0}:${PLC_PORT_HTTP:-65496}:80
+      - ${PLC_IP_HTTP:-0.0.0.0}:${PLC_PORT_HTTPS:-65497}:443
+      # - ${PLC_IP_CACHE:-0.0.0.0}:${PLC_PORT_CACHE:-65498}:8000
+      # - ${PLC_IP_LLAMA_CPP:-0.0.0.0}:${PLC_PORT_LLAMA_CPP:-65499}:8080
+    cap_add:
+      - NET_ADMIN # For NetBird service
+    devices:
+      - /dev/dri:/dev/dri # For AMD / Intel GPUs
+      - /dev/net/tun:/dev/net/tun # For NetBird service
+    cpus: '${RESOURCE_LIMIT_CPU}'
+    mem_limit: ${RESOURCE_LIMIT_MEMORY}M
+    memswap_limit: ${RESOURCE_LIMIT_MEMORY}M
+
+networks:
+  default:
+    driver: bridge
+    # driver_opts:
+    #   com.docker.network.host_ipv4: "${OUTGOING_IP:-}"
+    ipam:
+      driver: default
+      config:
+        - subnet: ${NETWORK_SUBNET}
