@@ -70,31 +70,19 @@ docker run -d \
 You can also download other compatible models manually instead of default models. Customize model templates in `Configuration/Model` folder to adjust with your customization.
 
 ### General: `Google Gemma 4 E4B Q4`
-- #### Main
-    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf`
-    - Local file: `General.gguf`
-- #### MTP
-    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mtp-gemma-4-E4B-it.gguf`
-    - Local file: `General-MTP.gguf`
-- #### MMProj
-    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mmproj-F32.gguf`
-    - Local file: `General-MMProj.gguf`
+- [Main](https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf) as `General.gguf`
+- [MTP](https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mtp-gemma-4-E4B-it.gguf) as `General-MTP.gguf`
+- [MMProj](https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mmproj-F32.gguf) as `General-MMProj.gguf`
 
 ### Autocomplete: `Google Gemma 4 E2B Q4`
-- #### Main
-    - URL: `https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/gemma-4-E2B-it-qat-UD-Q4_K_XL.gguf`
-    - Local file: `Autocomplete.gguf`
-- #### MTP
-    - URL: `https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/mtp-gemma-4-E2B-it.gguf`
-    - Local file: `Autocomplete-MTP.gguf`
+- [Main](https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/gemma-4-E2B-it-qat-UD-Q4_K_XL.gguf) as`Autocomplete.gguf`
+- [MTP](https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/mtp-gemma-4-E2B-it.gguf) as `Autocomplete-MTP.gguf`
 
 ### Text embed: `Nomic Embed Text Q4`
-- URL: `https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q4_K_M.gguf`
-- Local file: `Text-Embed.gguf`
+- [Main](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q4_K_M.gguf) as `Text-Embed.gguf`
 
 ### Rerank: `Qwen 3 Reranker 0.6B Q8`
-- URL: `https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/resolve/main/qwen3-reranker-0.6b-q8_0.gguf`
-- Local file: `Rerank.gguf`
+- [Main](https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/resolve/main/qwen3-reranker-0.6b-q8_0.gguf) as `Rerank.gguf`
 
 ## 💡 How it works?
 
