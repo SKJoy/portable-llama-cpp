@@ -57,6 +57,41 @@ docker run -d \
     skjoy2001/portable-llama-cpp:latest
 ```
 
+## 🧠 Default models
+
+**Portable LLaMA.CPP** will try to download the default models on it's own. However, model load will fail if a download is interrupted. You can restart the container to download missing models again, or you can download the models manually.
+
+**Model folder**: `Model` (on host)
+
+You can also download other compatible models manually instead of default models. Customize model templates in `Configuration/Model` folder to adjust with your customization.
+
+### General: `Google Gemma 4 E4B Q4`
+- #### Main
+    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf`
+    - Local file: `General.gguf`
+- #### MTP
+    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mtp-gemma-4-E4B-it.gguf`
+    - Local file: `General-MTP.gguf`
+- #### MMProj
+    - URL: `https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mmproj-F32.gguf`
+    - Local file: `General-MMProj.gguf`
+
+### Autocomplete: `Google Gemma 4 E2B Q4`
+- #### Main
+    - URL: `https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/gemma-4-E2B-it-qat-UD-Q4_K_XL.gguf`
+    - Local file: `Autocomplete.gguf`
+- #### MTP
+    - URL: `https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/mtp-gemma-4-E2B-it.gguf`
+    - Local file: `Autocomplete-MTP.gguf`
+
+### Text embed: `Nomic Embed Text Q4`
+- URL: `https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q4_K_M.gguf`
+- Local file: `Text-Embed.gguf`
+
+### Rerank: `Qwen 3 Reranker 0.6B Q8`
+- URL: `https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/resolve/main/qwen3-reranker-0.6b-q8_0.gguf`
+- Local file: `Rerank.gguf`
+
 ## 💡 How it works?
 
 **Start** the container => Automatic **model download** => **Connect** your AI client => **DONE**

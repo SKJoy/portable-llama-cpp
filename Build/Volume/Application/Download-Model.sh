@@ -10,8 +10,8 @@ echo "- Downloading models; please wait..."
 
 # General
 [ ! -f "${MODEL_PATH}General.gguf" ] && curl -L "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf" -o "${MODEL_PATH}General.gguf"
-[ ! -f "${MODEL_PATH}General-MMProj.gguf" ] && curl -L "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mmproj-F32.gguf" -o "${MODEL_PATH}General-MMProj.gguf"
 [ ! -f "${MODEL_PATH}General-MTP.gguf" ] && curl -L "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mtp-gemma-4-E4B-it.gguf" -o "${MODEL_PATH}General-MTP.gguf"
+[ ! -f "${MODEL_PATH}General-MMProj.gguf" ] && curl -L "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/mmproj-F32.gguf" -o "${MODEL_PATH}General-MMProj.gguf"
 
 # Autocomplete
 [ ! -f "${MODEL_PATH}Autocomplete.gguf" ] && curl -L "https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF/resolve/main/gemma-4-E2B-it-qat-UD-Q4_K_XL.gguf" -o "${MODEL_PATH}Autocomplete.gguf"
