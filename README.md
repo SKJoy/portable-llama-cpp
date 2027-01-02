@@ -20,7 +20,7 @@ An **out of the box** functional **AI** inference package. It is based on **LLaM
 
 ### 🐳 One line [**Docker** container launcher](https://cdn.cozmi.me/plc/generate.php)
 
-This is the recommended way. The example below are for the bare minimal technical demonstration. Check `⚙️ Automated deployment` section too
+This is the recommended way. The example below are for the bare minimal technical demonstration. Check `⚙️ Automated deployment` section too.
 
 ### 💻 **CPU** only
 
