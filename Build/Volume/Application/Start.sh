@@ -7,7 +7,9 @@ bash /Application/Map-Bearer-token-for-NginX.sh
 bash /Application/Update-LLaMA.CPP-Model-INI.sh
 bash /Application/Start-NetBird.sh &
 
+echo " "
 echo "==============[ SYSTEM STARTED ]=============="
+echo " "
 
 
 

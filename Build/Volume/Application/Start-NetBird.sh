@@ -1,10 +1,10 @@
 #!/bin/bash
 
-echo " "
-echo "- NetBird"
-echo "  - Management URL: ${NETBIRD_MANAGEMENT_URL}"
-echo "  - Setup key: ${NETBIRD_SETUP_KEY}"
-echo " "
+# echo " "
+# echo "- NetBird"
+# echo "  - Management URL: ${NETBIRD_MANAGEMENT_URL}"
+# echo "  - Setup key: ${NETBIRD_SETUP_KEY}"
+# echo " "
 
 # Wait till NetBird Daemon is available
 for _ in $(seq 1 30); do
