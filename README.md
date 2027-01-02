@@ -59,7 +59,7 @@ docker run -d \
 
 ## 🧠 Default models
 
-⚠️ **WARNING**: Container will not function untill all the default models are available.
+⚠️ **WARNING**: Container will not function untill all the default models are available. Check container log for model availability status.
 
 **Portable LLaMA.CPP** will try to download the default models on it's own. However, model load will fail if a download is interrupted. You can restart the container to download missing models again, or you can download the models manually.
 
