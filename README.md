@@ -67,7 +67,7 @@ docker run -d \
 
 **Model folder**: `Model` (on host)
 
-You can also download other compatible models manually instead of default models. Customize model templates in `Configuration/Model` folder to adjust with your customization.
+You can also download other compatible models manually instead of default models. Customize model templates in `Configuration/Model` folder (on host) to adjust.
 
 ### General: `Google Gemma 4 E4B Q4`
 - [Main](https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF/resolve/main/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf) as `General.gguf`
